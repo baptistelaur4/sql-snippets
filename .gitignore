@@ -1,0 +1,5 @@
+# sql-snippets (baptistelaur4) local ignores
+*.db
+*.sqlite
+*.bak
+.idea/
